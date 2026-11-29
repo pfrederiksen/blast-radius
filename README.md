@@ -1,3 +1,5 @@
+![blast-radius](docs/images/header.png)
+
 # blast-radius
 
 [![CI](https://github.com/pfrederiksen/blast-radius/actions/workflows/pr.yml/badge.svg)](https://github.com/pfrederiksen/blast-radius/actions/workflows/pr.yml)
