@@ -34,7 +34,7 @@ The Formula is published to the [`pfrederiksen/homebrew-tap`](https://github.com
 
 ### Go Install
 
-Requires Go 1.23+ (see `go.mod`).
+Requires Go 1.24+ (see `go.mod`).
 
 ```bash
 go install github.com/pfrederiksen/blast-radius@latest
@@ -650,7 +650,7 @@ done
 
 ### Prerequisites
 
-- Go 1.23+ (module version in `go.mod`)
+- Go 1.24+ (module version in `go.mod`)
 - AWS credentials configured for integration-style manual runs (unit tests do not require live AWS)
 - Optional: [golangci-lint](https://golangci-lint.run/), [Graphviz](https://graphviz.org/) for DOT rendering locally
 
