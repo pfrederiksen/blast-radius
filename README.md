@@ -666,7 +666,7 @@ go build -o blast-radius .
 go test ./...
 ```
 
-Race detector and coverage (matches PR CI):
+Race detector and coverage (matches CI):
 
 ```bash
 go test -race -coverprofile=coverage.txt -covermode=atomic ./...
@@ -698,7 +698,7 @@ GitHub Actions workflows:
 
 | Workflow | Trigger | Purpose |
 |----------|---------|---------|
-| [`.github/workflows/pr.yml`](.github/workflows/pr.yml) | Pull requests to `main` | `go test` (race + coverage), `golangci-lint`, `go build`, `--help` smoke check |
+| [`.github/workflows/pr.yml`](.github/workflows/pr.yml) | Pushes and pull requests to `main` | `go test` (race + coverage), `golangci-lint`, `go build`, `--help` smoke check |
 | [`.github/workflows/release.yml`](.github/workflows/release.yml) | Tags matching `v*` | GoReleaser: multi-platform binaries, GitHub Release, Homebrew tap update |
 
 Dependabot (`.github/dependabot.yml`) updates Go modules and GitHub Actions weekly.
