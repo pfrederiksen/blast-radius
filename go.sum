@@ -14,8 +14,8 @@ github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.16 h1:bWoYJYpid0zXdCRtVt
 github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.16/go.mod h1:LycSBK17P+QuhKrRYLk7RQckE8S7LzrVf7uPWQINoO8=
 github.com/aws/aws-sdk-go-v2/internal/ini v1.8.4 h1:WKuaxf++XKWlHWu9ECbMlha8WOEGm0OUEZqm4K/Gcfk=
 github.com/aws/aws-sdk-go-v2/internal/ini v1.8.4/go.mod h1:ZWy7j6v1vWGmPReu0iSGvRiise4YI5SkR3OHKTZ6Wuc=
-github.com/aws/aws-sdk-go-v2/service/applicationautoscaling v1.51.13 h1:3iTVRonMdDzdzrq9nwJZ2mz0k3WVv/08H5FqaP4klwI=
-github.com/aws/aws-sdk-go-v2/service/applicationautoscaling v1.51.13/go.mod h1:ejljXktGVh8zsQ4NvRL+hHvLqdMDr71LFdefC2VzN+g=
+github.com/aws/aws-sdk-go-v2/service/applicationautoscaling v1.52.1 h1:VNu/SKh4HyX6oc5ro0Ar12XcxbDQQuDdvCupTELQbqg=
+github.com/aws/aws-sdk-go-v2/service/applicationautoscaling v1.52.1/go.mod h1:S/O0GuZGO/Hmpvu4qluT5gbHaWZoewswQq+dIzZzNRI=
 github.com/aws/aws-sdk-go-v2/service/ec2 v1.279.1 h1:hnNVFVOYrzJjkqI+mxc1M4ztgcVw986n0t0TCPlnDPY=
 github.com/aws/aws-sdk-go-v2/service/ec2 v1.279.1/go.mod h1:Uy+C+Sc58jozdoL1McQr8bDsEvNFx+/nBY+vpO1HVUY=
 github.com/aws/aws-sdk-go-v2/service/ecs v1.107.1 h1:yyezbpR0vLfbhAw715RSqcT+cGebF1l4QJbPgZY7RE0=
