@@ -28,8 +28,8 @@ github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.16 h1:x0qO3JZt
 github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.16/go.mod h1:8lRrVGhop7/iHvI4dXzEbar88aruEv1dMSdzoC+noQ0=
 github.com/aws/aws-sdk-go-v2/service/lambda v1.120.1 h1:82XqAmqlypb6R8KXMu4cbkLJYm+tK0yqlDRf2fEb+hs=
 github.com/aws/aws-sdk-go-v2/service/lambda v1.120.1/go.mod h1:Vd2EjO+SDnlvrhTmWoC9kCT0gHrpQPbIl2uoY2SrKJk=
-github.com/aws/aws-sdk-go-v2/service/rds v1.134.1 h1:o3LuFh707dQxZtovvzRrqcwAtwPLY0B90z81cr3cpgY=
-github.com/aws/aws-sdk-go-v2/service/rds v1.134.1/go.mod h1:jG8MJanS6J1UVAeiLsnJDQWB00+4Z6B9QrHpvZ6bFAc=
+github.com/aws/aws-sdk-go-v2/service/rds v1.137.1 h1:ZRYbOyJdNAdzpSQXjO/p8HdhQk6ItmJBqZWPMop3xP0=
+github.com/aws/aws-sdk-go-v2/service/rds v1.137.1/go.mod h1:eejdVlkbs2ib9WYbCMZnJ7TlJqU74e2c3F7gHAxdebU=
 github.com/aws/aws-sdk-go-v2/service/route53 v1.73.1 h1:Ntuzred9TbKdYyi42KJhx64JsHmRZ8fVFoHuEsV3V9E=
 github.com/aws/aws-sdk-go-v2/service/route53 v1.73.1/go.mod h1:zAO2tYBWrq72zQ5XEsqNedC2nmFSgE8Qh5US3/TSqDo=
 github.com/aws/aws-sdk-go-v2/service/signin v1.15.0 h1:KLnCFWwJU61kKbyd/iNjVmAGGLrDfgNoaK1M2S7Mrpw=
