@@ -8,7 +8,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/applicationautoscaling v1.52.1
 	github.com/aws/aws-sdk-go-v2/service/ec2 v1.279.1
 	github.com/aws/aws-sdk-go-v2/service/ecs v1.107.1
-	github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2 v1.54.6
+	github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2 v1.67.0
 	github.com/aws/aws-sdk-go-v2/service/lambda v1.120.1
 	github.com/aws/aws-sdk-go-v2/service/rds v1.137.1
 	github.com/aws/aws-sdk-go-v2/service/route53 v1.73.1
