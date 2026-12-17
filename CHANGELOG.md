@@ -7,6 +7,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.1.1] - 2026-12-17
+
+### Changed
+- Updated the AWS SDK for Go v2 modules (config, Application Auto Scaling, ECS, ELBv2, Lambda, RDS, Route 53).
+- Go 1.24 or newer is now required to build from source.
+- Expanded the README with install, usage, configuration and development guides.
+
+
 ### Added
 - Comprehensive usage examples and real-world scenarios in README
 - Edge case tests for ARN parsing and graph operations

@@ -43,7 +43,7 @@ go install github.com/pfrederiksen/blast-radius@latest
 Pin a release tag if you prefer:
 
 ```bash
-go install github.com/pfrederiksen/blast-radius@v0.1.0
+go install github.com/pfrederiksen/blast-radius@v0.1.1
 ```
 
 Ensure `$(go env GOPATH)/bin` is on your `PATH`.
