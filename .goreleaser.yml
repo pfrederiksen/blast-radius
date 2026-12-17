@@ -67,7 +67,7 @@ brews:
     description: "Local-first AWS dependency graph CLI to understand blast radius before changes"
     license: Apache-2.0
     test: |
-      system "#{bin}/blast-radius --help"
+      system "#{bin}/blast-radius", "--help"
     install: |
       bin.install "blast-radius"
 
