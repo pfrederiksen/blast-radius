@@ -10,7 +10,7 @@ require (
 	github.com/aws/aws-sdk-go-v2/service/ecs v1.107.1
 	github.com/aws/aws-sdk-go-v2/service/elasticloadbalancingv2 v1.68.3
 	github.com/aws/aws-sdk-go-v2/service/lambda v1.120.1
-	github.com/aws/aws-sdk-go-v2/service/rds v1.139.1
+	github.com/aws/aws-sdk-go-v2/service/rds v1.139.2
 	github.com/aws/aws-sdk-go-v2/service/route53 v1.76.2
 	github.com/spf13/cobra v1.10.2
 )
@@ -22,8 +22,8 @@ require (
 	github.com/aws/aws-sdk-go-v2/internal/configsources v1.5.20 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/endpoints/v2 v2.8.20 // indirect
 	github.com/aws/aws-sdk-go-v2/internal/v4a v1.5.19 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.31 // indirect
-	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.19 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/accept-encoding v1.13.32 // indirect
+	github.com/aws/aws-sdk-go-v2/service/internal/presigned-url v1.14.20 // indirect
 	github.com/aws/aws-sdk-go-v2/service/signin v1.16.2 // indirect
 	github.com/aws/aws-sdk-go-v2/service/sso v1.41.2 // indirect
 	github.com/aws/aws-sdk-go-v2/service/ssooidc v1.46.2 // indirect
